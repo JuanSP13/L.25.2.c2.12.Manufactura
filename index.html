@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h2>MANUFACTURA</h2>
+    <section id = "empleadoForm" hidden>
+        <h3 style="width: 250px">Empleado <span id="empleadoForm_lblTipo"></span></h3>
+        <label>Cédula:
+            <input type="text" id="empleadoForm_inCedula"></input>
+        </label>
+        <label>Nombre:
+            <input type="text" id="empleadoForm_inNombre"></input>
+        </label>
+        <label>Sueldo Base:
+            <input type="number" id="empleadoForm_inSueldoB"></input>
+        </label>
+        <label hidden id="empleadoForm_divInHorasEx">Horas Extras:
+            <input type="number" id="empleadoForm_inHorasEx"></input>
+        </label>    
+        <label hidden id="empleadoForm_divInNocturno">Nocturno
+            <input type="string" id="empleadoForm_inNocturno"></input>
+        </label>
+        <div>
+            <button id="empleadoForm_btAceptarOperador" hidden>Aceptar</button>
+            <button id="empleadoForm_btAceptarDirectivo" hidden>Aceptar</button>
+            <button id="empleadoForm_btCancelar">Cancelar</button>
+        </div>
+    </section>
+    <section id="mainForm">
+        <h3>Empleados procesados</h3>
+        <table>
+            <thead>
+                <th>Cédula</th>
+                <th>Nombre</th>
+                <th>Sueldo Base</th>
+                <th>Horas Extras</th>
+                <th>Nocturno?</th>
+                <th>Monto Prima</th>
+                <th>Monto Adicional</th>
+                <th>Sueldo Mensual</th>
+            </thead>
+            <tbody id="mainForm_dataEmpleados"></tbody>
+        </table>
+        <div class="divBotones">
+            <button id="mainForm_btAgregarOperador">+Empleado Operador</button>
+            <button id="mainForm_btAgregarDirectivo">+Empleado Directivo</button>
+        </div>
+        <h3>Info de la empresa</h3>
+        <div class="divSalida">
+            <label>Total pagado: $
+                <span id="mainForm_lblTotalPagado"></span>
+            </label>
+            <label>Monto Prima Operadores: $
+                <span id="mainForm_lblMontoPrimaO"></span>
+            </label>
+            <label>Monto Adicional Directivos: $
+                <span id="mainForm_lblMontoAdcnlD"></span>
+            </label>
+        </div>
+    </section>
+    <script type="module">
+        import Cl_index from "./dist/Cl_index.js";
+        new Cl_index()
+    </script>
+</body>
+</html>

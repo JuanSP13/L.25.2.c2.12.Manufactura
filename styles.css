@@ -1,0 +1,80 @@
+*{
+  background-color: #d1fae0;
+}
+section {
+    border: 3px solid cadetblue;
+    border-radius: 6px;
+    margin-top: 10px;
+    padding: 10px;
+    margin: 0 auto;
+}
+h2 {
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+}
+label {
+    margin-top: 1px;
+}
+
+h3,
+#empleadoForm_lblTipo{
+  color: rgb(0, 0, 0);
+  background-color: #45ce89;
+  padding: 3px;
+  border-radius: 1cap;
+  text-align: center;
+  margin-top: 0px;
+}
+h4 {
+  margin-top: 1px;
+  margin-bottom: 0px;
+  font-style: italic;
+  font-weight: normal;
+  color: rgb(0, 0, 0);
+}
+button {
+  margin-top: 10px;
+  background-color: #538e6c;
+  border-color: cadetblue;
+  border-radius: 7px;
+  color: rgb(0, 0, 0);
+  padding: 5px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+input {
+  width: 100px;
+}
+table,
+th,
+td {
+  border: 2px solid #005b93;
+  text-align: center;
+}
+#empleadoForm {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  width: 250px;
+  font-weight: bold;
+}
+#mainForm {
+  display: flex;
+  flex-direction: column;
+  width: 700px;
+}
+.colCurrency {
+  text-align: right;
+  padding-left: 10px;
+}
+.colNumber {
+  column-width: 50px;
+}
+.colString {
+  column-width: 100px;
+}
+.divSalida {
+  display: flex;
+  flex-direction: column;
+}
